@@ -1,0 +1,23 @@
+{
+  "name": "jenkinsrun1",
+  "version": "1.0.0",
+  "description": "JenkinsRun1",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adityatakale822/JenkinsRun1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/adityatakale822/JenkinsRun1/issues"
+  },
+  "homepage": "https://github.com/adityatakale822/JenkinsRun1#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.2"
+  }
+}
